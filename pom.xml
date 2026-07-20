@@ -151,7 +151,7 @@
                 <version>3.5.1</version>
                 <configuration>
                     <to>
-                        <image>louisojibe/${project.artifactId}:latest</image>
+                        <image>louisojibe/${project.artifactId}:v1</image>
                     </to>
                 </configuration>
             </plugin>
